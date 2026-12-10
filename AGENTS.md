@@ -101,6 +101,9 @@ Situations extend EventEmitter with standardized events:
 ### Strings
 - Prefer double quotes `"` to delimit JavaScript strings (test names included), so French apostrophes need no escaping: `it("affiche l'écran d'erreur")`, not `it('affiche l\'écran d\'erreur')`.
 
+### Naming
+- Domain vocabulary is in French, but names of specific technical objects (browser APIs, libraries) stay in English: a parameter receiving the `window` object is named `window`, not `fenetre`; same for `document`, `navigator`, etc.
+
 ## Webpack Configuration Notes
 
 - **Code Splitting**: Each situation gets its own bundle
