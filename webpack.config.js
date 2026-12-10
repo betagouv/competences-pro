@@ -179,11 +179,5 @@ module.exports = {
       __VUE_OPTIONS_API__: true,
       __VUE_PROD_DEVTOOLS__: false
     })
-  ],
-  devServer: {
-    contentBase: './src/public',
-    host: '0.0.0.0',
-    disableHostCheck: true,
-    port: 7700
-  }
+  ]
 };

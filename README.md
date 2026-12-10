@@ -67,10 +67,9 @@ MATOMO_ID=
 export URL_API=http://localhost:3000/pro
 ```
 
-## Démarrer un serveur Webpack en local (mode développement)
+## Démarrer l'application en local (mode développement)
 
-
-### Démarrer l'application avec webpack server
+Lance le serveur express (`server.js`) et webpack en mode watch :
 
 ```
 $> npm install && npm run dev
